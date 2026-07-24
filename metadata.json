@@ -1,0 +1,6 @@
+{
+  "name": "Standalone HTML Suite",
+  "description": "A single pure HTML file productivity application using Vanilla JS and CSS that runs directly in any browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
